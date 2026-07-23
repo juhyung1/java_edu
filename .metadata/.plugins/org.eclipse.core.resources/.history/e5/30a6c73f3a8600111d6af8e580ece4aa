@@ -1,0 +1,12 @@
+package modifier06_object_array;
+
+// 싱글턴 패턴
+public class PersonMaganer {
+	private Person[] personArr = new Person[100];
+	
+	// 1. 외부에서 만들 수 있으니까 목록이 2개 생겨버린다
+	// 기본 생성자 막기
+	private PersonMaganer() {
+		
+	}
+}

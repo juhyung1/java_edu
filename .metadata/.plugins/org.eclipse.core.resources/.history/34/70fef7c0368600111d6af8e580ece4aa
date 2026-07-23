@@ -1,0 +1,7 @@
+package modifier03_protected2;
+
+import modifier03_protected.Person;
+
+public class Child extends Person{
+
+}

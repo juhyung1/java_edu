@@ -1,0 +1,35 @@
+
+public class Q1 {
+
+	public static void main(String[] args) {		
+		int[] nums = {64, 53, 123, 23, 444, 98, 12};
+		// 길이는 7
+	 	
+		int N = nums.length;
+		
+		// 1. 최솟값을 구하자
+//		int min = Integer.MAX_VALUE;
+//		int min = 987654321;
+//		int min = 1000; // 주어진 범위에서 가장 큰 값을
+		int min = nums[0];
+		for(int i = 0; i < N; i++) {
+			if(min > nums[i]) {
+				min = nums[i];
+			}
+			
+		}
+		System.out.println(min);
+		
+		// 2. 최댓값을 구하자
+		int max = 0; // 범위를 잘 살펴보고 결정하자!
+		for(int i = N-1; i >= 0; i--) {
+			if(max < nums[i]) {
+				max = Math.max(max, nums[i]);
+			}
+		}
+		System.out.println(max);
+		
+		
+	}
+
+}

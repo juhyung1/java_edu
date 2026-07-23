@@ -1,0 +1,12 @@
+package java04jj;
+
+public class Person {
+	// 인스턴스 변수(객체마다 고유한 값을 가짐)
+	String name;
+	int age;
+	String hobby;
+	
+	// 클래스 변수
+	static int pCount = 1; // 지역변수가 아닌 이상 초기화하지 않아도 0
+
+}

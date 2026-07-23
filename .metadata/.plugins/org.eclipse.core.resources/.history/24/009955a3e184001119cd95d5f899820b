@@ -1,0 +1,10 @@
+package java_01_기본문법;
+
+public class arraytest01 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,25 @@
+package java_01_기본문법;
+
+import java.util.*;
+
+public class AirCrashes {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+		Scanner sc = new Scanner(System.in);
+		int airplane = sc.nextInt();
+		
+		int[] people = new int[airplane];
+		
+		
+		for(int i = 0; i < airplane; i++) {
+			people[i] = sc.nextInt();
+		}
+		
+		System.out.println(Arrays.toString(people));
+
+	}
+
+}

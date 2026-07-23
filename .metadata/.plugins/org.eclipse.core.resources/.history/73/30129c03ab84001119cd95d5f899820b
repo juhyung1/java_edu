@@ -1,0 +1,12 @@
+package java_01_기본문법;
+
+public class ArrayTest {
+
+	public static void main(String[] args) {
+		int[] num = new int[] {10,9,8,7,6,5,4,3,2,1};
+		
+		
+
+	}
+
+}

@@ -1,0 +1,32 @@
+package java_01_기본문법;
+
+import java.util.*;
+
+public class Fernace {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		int time = 0;
+		
+		Scanner sc = new Scanner(System.in);
+		
+		int currentTem = sc.nextInt(); 	// 1도 이상
+		int wantTem = sc.nextInt(); 	// 1000도 미만
+		int buttons = sc.nextInt();		// 버튼 수 (1개이상 5개이하)
+		
+		
+		for(int i = 0; i < buttons; i++) {
+			int a = sc.nextInt();
+			int b = sc.nextInt();
+			int c = sc.nextInt();
+			int d = sc.nextInt();
+			int e = sc.nextInt();
+			System.out.println(a + b +c+d+e);
+		}
+		
+	
+
+	}
+
+}

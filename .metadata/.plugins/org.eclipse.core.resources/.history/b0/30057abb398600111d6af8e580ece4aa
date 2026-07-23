@@ -1,0 +1,5 @@
+package modifier06_object_array;
+
+public class PersonMaganer {
+	private Person[] personArr = new Person[100];
+}
