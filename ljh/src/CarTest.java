@@ -20,6 +20,7 @@ public class CarTest {
 		
 		CarManager cm = new CarManager();
 		
+		
 		cm.add(car1);
 		cm.add(car2);
 		

@@ -10,7 +10,7 @@ public class CarManager {
 	public boolean add(Car car) {
 		// 빈칸의 개수가 1개라고 생각하지 말것
 		if(size < carList.length) {
-			carList[size] = car;
+			carList[size++] = car;
 			return true;
 		} else {
 			return false;
@@ -33,16 +33,17 @@ public class CarManager {
 	public Car[] searchByModelName(String modelName) {
 		int cnt = 0;
 		for (int i = 0; i < this.size; i++) {
-			if (carList[i].__________.__________)
+			if (carList[i].getModelName().contains(modelName))
 				cnt++;
 		}
 
 		Car[] result = new Car[cnt];
 		int idx = 0;
 		for (int i = 0; i < this.size; i++) {
-			if (carList[i].__________.__________)
-				__________ = carList[i];
+			if (carList[i].getModelName().contains(modelName))
+				result[idx++] = carList[i];
 		}
 		return result;
 	}
 }
+
