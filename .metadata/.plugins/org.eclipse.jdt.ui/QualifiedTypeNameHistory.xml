@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="java.util.Arrays"/>
     <fullyQualifiedTypeName name="java.util.Date"/>
     <fullyQualifiedTypeName name="modifier02_default1.Person"/>
     <fullyQualifiedTypeName name="modifier03_protected.Person"/>
     <fullyQualifiedTypeName name="modifier04_public1.Person"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="ws_06_3.BookManager"/>
 </qualifiedTypeNameHistroy>
