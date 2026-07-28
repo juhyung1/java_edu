@@ -75,8 +75,4 @@ public class Product {
 				+ ", brand=" + brand + ", desc=" + desc + "]";
 	}
 	
-	
-	
-	
-
 }

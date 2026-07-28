@@ -53,14 +53,5 @@ public class Review {
 	public String toString() {
 		return "Review [reviewId=" + reviewId + ", pCode=" + pCode + ", writer=" + writer + ", content=" + content
 				+ "]";
-	}
-	
-	
-	
-	
-	
-	
-	
-	
-	
+	}	
 }

@@ -218,7 +218,4 @@ public class ProductManager {
 			return ref;
 		}
 		
-		
-	
-
 }

@@ -62,24 +62,11 @@ public class ProductTest {
 		
 		for(Product p : manager.getProductList()) {
 			System.out.println(p);
-		}
-		
-	
+		}	
 		
 		System.out.println("\n***************** 재고 총 가격 *****************");
-		System.out.println(manager.getTotalPrice());
-		
-		
-		
-		
-		
-		
-		
-		
-		
+		System.out.println(manager.getTotalPrice());	
 		
 	}
-	
-	
-
+		
 }

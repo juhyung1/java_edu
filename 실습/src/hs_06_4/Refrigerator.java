@@ -47,9 +47,6 @@ public class Refrigerator extends Product{
 		return super.toString() + "Refrigerator [category=" + category + ", liter=" + liter + ", freezer=" + freezer + ", year=" + year
 				+ "]";
 	}
-	
-	
-
 }
 
 
