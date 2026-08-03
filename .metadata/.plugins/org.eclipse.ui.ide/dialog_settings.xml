@@ -33,6 +33,7 @@
 		<item key="WizardProjectsImportPage.STORE_HIDE_CONFLICTING_PROJECTS_ID" value="false"/>
 		<item key="WizardProjectsImportPage.STORE_SKIP_DOT_FOLDERS" value="true"/>
 		<list key="WizardProjectsImportPage.STORE_DIRECTORIES">
+			<item value="C:\Users\SSAFY\Desktop\java\java_edu"/>
 			<item value="C:\java_workspace\관통PJT"/>
 			<item value="C:\java_workspace\관통PJT\1-pjt"/>
 		</list>
